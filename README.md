@@ -33,6 +33,12 @@ The Smart API Test Runner UI serves as a frontend bridge to your backend automat
 This architecture allows you to maintain your backend independently while the UI provides an intuitive testing interface.
 
 ---
+## 🔐 Authorization Support
+Currently designed for single authorization APIs. The framework is optimized to work with APIs that use a single authentication method across all endpoints, such as:
+
+Bearer Token authentication
+
+⚠️ Note: Multiple authorization schemes or endpoint-specific auth configurations are not currently supported.
 
 ## ✨ Features
 
